@@ -22,5 +22,5 @@ window.CONTENT = {
     "headline.txt": "sobre",
   },
   sections: ["sobre", "projetos", "stack", "log", "times", "contato"],
-  contact: { email: "[e-mail]", linkedin: "[LinkedIn]", web: "https://escobar.fun" },
+  contact: { email: "pedro@escobar.cool", linkedin: "https://www.linkedin.com/in/escobarpython", web: "https://escobar.fun" },
 };
