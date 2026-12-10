@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pedro@sterra:~$ · Pedro Escobar</title>
+  <meta name="description" content="Pedro Escobar, 16 anos, Porto Alegre. Desenvolvedor Web, Backend e iOS, orquestração de agentes e IA. Make tech fun again.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Tema/CRT salvos aplicados antes da pintura (evita "flash") -->
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem("crt")==="off")document.documentElement.dataset.crt="off";}catch(e){}document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">pular para o conteúdo</a>
+
+<!-- Boot: só na 1ª visita da sessão, ≤1,5s, qualquer tecla/clique pula (ver tabs.js) -->
+<div id="boot" class="boot" aria-hidden="true" hidden></div>
+
+<!-- ───────── barra de abas (tmux) ───────── -->
+<nav class="tabs" aria-label="Seções">
+  <ul>
+    <li><a href="#sobre"><span class="k">1</span>sobre</a></li>
+    <li><a href="#projetos"><span class="k">2</span>projetos</a></li>
+    <li><a href="#stack"><span class="k">3</span>stack</a></li>
+    <li><a href="#log"><span class="k">4</span>log</a></li>
+    <li><a href="#times"><span class="k">5</span>times</a></li>
+    <li><a href="#contato"><span class="k">6</span>contato</a></li>
+  </ul>
+  <button type="button" class="btn js-only" data-open-term>/ terminal</button>
+</nav>
+
+<main id="main">
+
+<!-- ───────── [1] sobre: neofetch + whoami + status ───────── -->
+<section id="sobre" class="grid-hero" aria-labelledby="sobre-t">
+  <h2 id="sobre-t" class="sr">sobre</h2>
+
+  <div class="panel neofetch" data-title="neofetch">
+    <div class="face-wrap">
+      <!-- conteúdo estático = fallback sem JS; face.js troca pela versão animada/por largura -->
+      <pre id="face" class="face" role="img" aria-label="Retrato de Pedro Escobar em arte ASCII">
+                    .`::::::`..
+                .:--===========-:.
+              .--================--.
+             `======================:
+            `========================`
+            -===++++++++++++++++++====
+            -==***ccccccccccccccc**==-
+            .=+cccccccccccccccccccc+=`
+            :=*ccccc**cccccc**ccccc*=-
+            :=*cccccccccccccccccccc*=-
+            `=+cccccccccccccccccccc+=`
+             ==*ccccccccccccccccccc==
+             `==cccccccccccccccccc+=`
+              `=+*cccccccccccccc*+=:
+               .-=+*ccccccccccc*+=`
+                 `-=+cccccccc*=-`
+                 .:==*******c==:.
+            .`:-====**********====-:`.
+          `-==+++++************+++++==-`.
+        :-==+++++++************+++++++===:.
+      `-===++++++++++++++++++++++++++++===-`
+     `--==++++++++++++++++++++++++++++++==--:
+    `::-====+++++++++++++++++++++++++++===--:`
+   .::--===++++++++++++++++++++++++++++===--::.</pre>
+    </div>
+    <div class="fetch">
+      <h1 class="name">
+        <pre class="banner" aria-hidden="true">
+██████╗ ███████╗██████╗ ██████╗  ██████╗
+██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔═══██╗
+██████╔╝█████╗  ██║  ██║██████╔╝██║   ██║
+██╔═══╝ ██╔══╝  ██║  ██║██╔══██╗██║   ██║
+██║     ███████╗██████╔╝██║  ██║╚██████╔╝
+╚═╝     ╚══════╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝</pre>
+        <span class="name-text">Pedro Escobar</span>
+        <span class="name-full">Pedro Escobar Dutra dos Santos</span>
+      </h1>
+      <p class="userhost"><span class="acc">pedro</span>@<span class="acc">sterra</span></p>
+      <p class="rule" aria-hidden="true">─────────────────</p>
+      <dl class="kv">
+        <div><dt>OS</dt><dd>Pedro 16.0</dd></div>
+        <div><dt>Host</dt><dd>Colégio Marista Champagnat (2º ano EM, Turma 2A)</dd></div>
+        <div><dt>Uptime</dt><dd>programando desde os 13</dd></div>
+        <div><dt>Shell</dt><dd>JavaScript</dd></div>
+        <div><dt>Focus</dt><dd>Web, Backend, iOS, Agentes de IA</dd></div>
+        <div><dt>Interests</dt><dd>IA/ML, segurança, finanças</dd></div>
+        <div><dt>Location</dt><dd>Porto Alegre, RS, Brasil</dd></div>
+        <div><dt>Goal</dt><dd>Eng. de Software no exterior (2028). Alvo: Concordia University, Montreal (Fall 2028); aberto a cidades dos EUA com time da NBA</dd></div>
+        <div><dt>Motto</dt><dd class="acc">make tech fun again</dd></div>
+      </dl>
+      <p class="swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></p>
+    </div>
+  </div>
+
+  <div class="panel whoami" data-title="whoami">
+    <p class="cmd">cat headline.txt</p>
+    <p class="headline">Estudante de Ensino Médio | Desenvolvedor Web, Backend e iOS | Orquestração de Agentes e IA | NADE Co-Founder | Ex-CFO Piriquituxos (JA Company of the Year 2026 Finalist)</p>
+    <p class="cmd">cat sobre.txt</p>
+    <p>Programo desde os 13 e gosto de pegar um problema real (da escola, de uma empresa, de uma planta que morreu) e transformar em algo que funciona.</p>
+    <p>Hoje faço <b>Web, Backend e iOS</b>, orquestro agentes de IA e cuidei de todo o dinheiro da Piriquituxos como Ex-CFO (JA Company of the Year 2026 Finalist).</p>
+    <p class="muted">Founder @ Sterra · Co-Founder e Co-president @ NADE · Ex-CFO (Diretor Financeiro) @ Piriquituxos S.A/E, JA Miniempresa 2026 · Freelance web dev (Orba Dev)</p>
+    <ul class="links">
+      <li><a href="mailto:[e-mail]">[e-mail]</a></li>
+      <li><a href="[LinkedIn]">[LinkedIn]</a></li>
+      <li><a href="https://escobar.fun">escobar.fun</a></li>
+      <li class="js-only"><button type="button" class="btn" data-pdf>baixar PDF</button></li>
+    </ul>
+  </div>
+
+  <div class="panel status" data-title="status">
+    <dl class="kv">
+      <div><dt>SAT</dt><dd><b class="acc">1470</b></dd></div>
+      <div><dt>ONIA 1ª fase</dt><dd><b class="acc">19/20</b> <span class="bar" aria-hidden="true">███████████████████░</span></dd></div>
+      <div><dt>média</dt><dd>~8,4</dd></div>
+      <div><dt>now playing</dt><dd>♪ ZERBY. — Sterra Records</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ───────── [2] projetos: ls projetos/ ───────── -->
+<section id="projetos" class="panel" data-title="[2] projetos" aria-labelledby="projetos-t">
+  <h2 id="projetos-t" class="cmd">ls projetos/</h2>
+  <ul class="ls">
+    <li><a href="#piriquituxos">piriquituxos.md</a></li>
+    <li><a href="#pesquisa-gpu">pesquisa-gpu.md</a></li>
+    <li><a href="#ic-jr-pucrs">ic-jr-pucrs.md</a></li>
+    <li><a href="#cactus-escobarfun">cactus-escobarfun.md</a></li>
+  </ul>
+
+  <details class="file" id="piriquituxos" open>
+    <summary><span class="cmd-inline">cat</span> piriquituxos.md <span class="muted">· JA Miniempresa 2026 · Diretor Financeiro</span></summary>
+    <div class="file-body">
+      <h3>Piriquituxos S.A/E</h3>
+      <p>Capa térmica de pelúcia colecionável (4 personagens), com tecido orgânico, linha de PET reciclado e enchimento de retalhos. Zero descarte. Eu cuidei do dinheiro. Todo ele.</p>
+      <pre class="bars" aria-hidden="true">meta      ██████████     100%
+produção  █████████████▉ 138,6%
+receita   █████████████▉ 138,6%
+lucro     █████████████▉ 139,2%</pre>
+      <dl class="kv nums">
+        <div><dt>ação</dt><dd>R$ 12 → <b class="acc">R$ 36,36</b></dd></div>
+        <div><dt>unidades vendidas</dt><dd><b class="acc">230</b></dd></div>
+        <div><dt>recorde num dia</dt><dd><b class="acc">76</b> (feira do Iguatemi)</dd></div>
+        <div><dt>lucro do ciclo</dt><dd><b class="acc">R$ 2.518,26</b></dd></div>
+        <div><dt>metas</dt><dd>produção e receita a 138,6%, lucro a 139,2%</dd></div>
+        <div><dt>Instagram</dt><dd>40 → 532 seguidores</dd></div>
+        <div><dt>doações</dt><dd>R$ 4.346,88 para o Lar Santo Antônio dos Excepcionais e o Instituto do Câncer Infantil</dd></div>
+      </dl>
+      <h4>prêmios</h4>
+      <ul class="dash">
+        <li>Campeã Regional de Porto Alegre</li>
+        <li>Miniempresa Destaque do RS</li>
+        <li><b>2º lugar no Nacional</b> (Prêmio Miniempresa Brasil 2026)</li>
+        <li><b>JA Company of the Year 2026 Finalist</b> (Quito, nov/2026)</li>
+      </ul>
+      <p>Entregas minhas: relatório final de 117 páginas, DRE, assembleia de acionistas em HTML, pitches (apresentei a parte financeira, em espanhol na final).</p>
+    </div>
+  </details>
+
+  <details class="file" id="pesquisa-gpu">
+    <summary><span class="cmd-inline">cat</span> pesquisa-gpu.md <span class="muted">· PIC, Champagnat · orient. Prof. Valmir Ninow</span></summary>
+    <div class="file-body">
+      <h3>Ataques de Canal Lateral em Grandes Modelos de Linguagem (LLMs) via Consumo de Energia de GPU</h3>
+      <p><b>Pergunta:</b> dá pra descobrir o que um LLM processa olhando o consumo de energia da GPU?</p>
+      <p><b>Setup:</b> GPT-2 e TinyLlama, RTX 5060 Ti, medição via NVML.</p>
+      <pre class="bars" aria-hidden="true">volume    ██████████████▉░░░  71–95%  <span class="ok">vaza</span>
+conteúdo  ░░░░░░░░░░░░░░░░░░  acaso   <span class="err">não vaza</span></pre>
+      <p><b>Resultado:</b> vaza o <b class="acc">volume</b> (quanto foi processado: 71–95% de acerto), não o conteúdo (nível do acaso).</p>
+      <ul class="dash">
+        <li>Nota do artigo: <b class="acc">9,0/10</b>.</li>
+        <li>Enviado como resumo ao EJC 2026 (MCT/PUCRS). Queremos publicar em revista.</li>
+        <li>Rigor: peguei e corrigi um bug de vazamento treino/teste que teria dado 100% de acerto falso.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="file" id="ic-jr-pucrs">
+    <summary><span class="cmd-inline">cat</span> ic-jr-pucrs.md <span class="muted">· IC Jr PUCRS · 2025 e 2026 · voluntário</span></summary>
+    <div class="file-body">
+      <h3>Iniciação Científica Júnior · PUCRS</h3>
+      <ul class="dash">
+        <li>2026: detecção de fala e Alzheimer (orientador Prof. Dalvan Griebler, Politécnica).</li>
+        <li>Agora: experimentos de contexto longo em LLMs (“A IA lê tudo o que você entrega?”), com modelo local, em pesquisa com doutores da PUCRS.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="file" id="cactus-escobarfun">
+    <summary><span class="cmd-inline">cat</span> cactus-escobarfun.md <span class="muted">· Cactus, escobar.fun e outros</span></summary>
+    <div class="file-body">
+      <h3>Cactus, escobar.fun e outros</h3>
+      <ul class="dash">
+        <li><b>Cactus v1 (2023):</b> sensor IoT de plantas (ESP32), feito com amigos, apresentado em feiras de tecnologia, chamou a atenção da liderança do Marista Brasil. Cactus v2 (XIAO ESP32-S3 + BME688, TinyML) está projetado.</li>
+        <li><b>escobar.fun (2024):</b> ecossistema de ferramentas para alunos (calculadoras de nota etc.), <b class="acc">+2.700 acessos orgânicos</b>, com tracker de analytics próprio (Supabase + JS).</li>
+        <li><b class="acc">3º lugar</b> no Hackathon da Rede Marista no TecnoPUC.</li>
+        <li>Outros: extensão de metas sincronizada com Supabase e Atalhos do iPhone; simulador NBA GM no navegador; jogo Convocado Copa 2026; plano de negócios fintech Thamer.</li>
+        <li><b>Orba Dev:</b> freelance de sites para negócios locais de Porto Alegre (propostas, orçamentos, prospecção).</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- ───────── [3] stack: ps aux da bancada ───────── -->
+<section id="stack" class="panel" data-title="[3] stack" aria-labelledby="stack-t">
+  <h2 id="stack-t" class="cmd">ps aux --bancada</h2>
+  <p class="muted">Legenda: <span class="st run">● running</span> uso todo dia · <span class="st built">◐ built</span> já construí com · <span class="st comp">○ compiling</span> aprendendo. Na dúvida, subestimei.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela da stack">
+  <table class="ps">
+    <thead><tr><th scope="col">TOOL</th><th scope="col">ÁREA</th><th scope="col">STATUS</th></tr></thead>
+    <tbody>
+      <tr><td>JavaScript vanilla</td><td>Web</td><td class="st run">● running</td></tr>
+      <tr><td>HTML/CSS</td><td>Web</td><td class="st run">● running</td></tr>
+      <tr><td>GitHub Pages</td><td>Web</td><td class="st run">● running</td></tr>
+      <tr><td>Supabase (banco, auth, analytics)</td><td>Backend</td><td class="st run">● running</td></tr>
+      <tr><td>Python</td><td>Backend</td><td class="st built">◐ built</td></tr>
+      <tr><td>Swift / SwiftUI <span class="muted">— app de demo do Cactus v2 projetado; mirando o Swift Student Challenge 2027</span></td><td>iOS</td><td class="st comp">○ compiling</td></tr>
+      <tr><td>Orquestração de Agentes, Claude Code</td><td>IA/agentes</td><td class="st run">● running</td></tr>
+      <tr><td>ML e LLMs (GPT-2, TinyLlama, modelos locais)</td><td>IA/agentes</td><td class="st built">◐ built</td></tr>
+      <tr><td>TinyML</td><td>IA/agentes</td><td class="st comp">○ compiling</td></tr>
+      <tr><td>ESP32</td><td>Hardware/IoT</td><td class="st built">◐ built</td></tr>
+      <tr><td>XIAO ESP32-S3, sensor BME688</td><td>Hardware/IoT</td><td class="st comp">○ compiling</td></tr>
+      <tr><td>NVML, medições de GPU</td><td>Segurança/pesquisa</td><td class="st built">◐ built</td></tr>
+      <tr><td>Análise estatística (ANOVA, KNN/SVM)</td><td>Segurança/pesquisa</td><td class="st built">◐ built</td></tr>
+      <tr><td>Planilhas (finanças)</td><td>Fora do código</td><td class="st run">● running</td></tr>
+      <tr><td>Word e PowerPoint (relatórios e decks)</td><td>Fora do código</td><td class="st built">◐ built</td></tr>
+      <tr><td>FL Studio e MPC</td><td>Fora do código</td><td class="st built">◐ built</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted"># regras da casa: construo primeiro, polo depois · se dá pra deixar divertido, deixo · relatório bom tem número que bate com a planilha</p>
+</section>
+
+<!-- ───────── [4] log: git log --graph ───────── -->
+<section id="log" class="panel" data-title="[4] log" aria-labelledby="log-t">
+  <h2 id="log-t" class="cmd">git log --graph --oneline</h2>
+  <ol class="gitlog" reversed>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2028</span> <span class="hash">f8a2e10</span> <span class="b">(HEAD → universidade)</span> Engenharia de Software ✈ <span class="muted">(planejado)</span></li>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2027</span> <span class="hash">e71c0d4</span> gec: Grêmio Estudantil, Diretor Financeiro · <span class="b">nade</span>: segundo ano</li>
+    <li><span class="g" aria-hidden="true">|\</span><span class="h">2026</span> <span class="hash">d5b93a1</span> piriquituxos · <span class="b">pic</span>: PIC de GPU · <span class="b">ic</span>: IC Jr PUCRS · <span class="b">nade</span>: co-fundação · NEXA RS</li>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2025</span> <span class="hash">b9d16c8</span> intercâmbio de 1 mês com curso de inglês na Columbia International College</li>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2024</span> <span class="hash">a2f8e35</span> <span class="b">pic</span>: 2º PIC destaque · escobar.fun no ar</li>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2023</span> <span class="hash">93c0b7e</span> cactus v1: sensor IoT de plantas</li>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2022</span> <span class="hash">7e14a9d</span> <span class="b">pic</span>: 1º PIC destaque da escola</li>
+    <li><span class="g" aria-hidden="true">* </span><span class="h">2021</span> <span class="hash">0c1d2e3</span> init: representante de turma (de novo em 2022, 2024, 2025 e 2026)</li>
+  </ol>
+</section>
+
+<!-- ───────── [5] times + hobbies + todo ───────── -->
+<section id="times" class="grid-2" aria-labelledby="times-t">
+  <div class="panel" data-title="[5] times">
+    <h2 id="times-t" class="cmd">ls -l ~/times</h2>
+    <ul class="lsl">
+      <li><b>nade/</b> <span>Co-Founder e co-president (com Rafael Magri). Núcleo Acadêmico de Desenvolvimento Estudantil. Lema: “Oportunidade anda por pessoas”. Aprovado pela escola; palestras e workshops planejados.</span></li>
+      <li><b>gec/</b> <span>Grêmio Estudantil: Diretor Financeiro em 2027.</span></li>
+      <li><b>progressus/</b> <span>Grupo do Cactus: Founder e President.</span></li>
+      <li><b>representante-de-turma/</b> <span>2021, 2022, 2024, 2025, 2026.</span></li>
+      <li><b>pic-destaque/</b> <span>PICs destaque da escola (2022 e 2024), enviados a universidades.</span></li>
+      <li><b>nexa-rs/</b> <span>Rede de ex-alunos da JA no RS.</span></li>
+      <li><b>empresario-sombra/</b> <span>Programa Empresário Sombra (Processor).</span></li>
+    </ul>
+  </div>
+  <div class="panel" data-title="~/hobbies">
+    <h2 class="cmd">cat ~/hobbies</h2>
+    <p class="np">♪ <b>ZERBY.</b> — Sterra Records <span class="eq" aria-hidden="true">▁▃▅▂▇▃</span></p>
+    <p>ZERBY. é meu projeto de música (boombap/hip-hop), FL Studio + MPC: álbum com tracklist, clipe dirigido (“Industria Zerby”) e roteiro de curta ambientado em Porto Alegre. <b>Sterra Records</b> é o selo que fundei.</p>
+    <ul class="dash">
+      <li>basquete: time Benchers · torcedor dos Pistons</li>
+      <li>vinil</li>
+      <li>academia</li>
+    </ul>
+    <h2 class="cmd">cat TODO.md</h2>
+    <ul class="todo">
+      <li class="done">[x] aprender o básico bem</li>
+      <li class="done">[x] prêmio nacional</li>
+      <li>[ ] Swift Student Challenge 2027</li>
+      <li>[ ] publicar o artigo da GPU</li>
+      <li>[ ] lançar o Sterraworld <span class="muted">(adesivos NFC pelo mundo, mapa de pins)</span></li>
+      <li>[ ] aplicar à universidade (out/2027)</li>
+      <li>[ ] ver o LeBron ao vivo</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────── [6] contato ───────── -->
+<section id="contato" class="panel" data-title="[6] contato" aria-labelledby="contato-t">
+  <h2 id="contato-t" class="cmd">contact --all</h2>
+  <dl class="kv">
+    <div><dt>email</dt><dd><a href="mailto:[e-mail]">[e-mail]</a></dd></div>
+    <div><dt>linkedin</dt><dd><a href="[LinkedIn]">[LinkedIn]</a></dd></div>
+    <div><dt>web</dt><dd><a href="https://escobar.fun">escobar.fun</a></dd></div>
+  </dl>
+  <p class="muted">feito à mão (com ajuda do Claude) · Porto Alegre, dezembro de 2026</p>
+</section>
+
+</main>
+
+<!-- ───────── barra de status (tmux) ───────── -->
+<footer class="statusbar" aria-label="Barra de status">
+  <span class="seg acc-bg">pedro@sterra</span>
+  <span class="seg">Porto Alegre <time id="clock">--:--</time></span>
+  <span class="seg hide-sm">branch: main</span>
+  <span class="seg js-only hide-sm"><button type="button" class="linkish" data-help>? ajuda</button></span>
+  <span class="seg js-only"><button type="button" class="linkish" data-open-term>/ terminal</button></span>
+</footer>
+
+<!-- ───────── terminal (overlay, acelerador) ───────── -->
+<section id="term" class="term" aria-label="Terminal" hidden>
+  <div class="term-head"><span>pedro@sterra: ~</span><button type="button" class="linkish" data-close-term>[esc] fechar</button></div>
+  <div id="term-out" class="term-out" role="log" aria-live="polite"></div>
+  <div class="chips" role="group" aria-label="Comandos rápidos">
+    <button type="button" data-cmd="ls">ls</button>
+    <button type="button" data-cmd="open projetos">projetos</button>
+    <button type="button" data-cmd="stack">stack</button>
+    <button type="button" data-cmd="contact">contato</button>
+    <button type="button" data-cmd="neofetch">neofetch</button>
+    <button type="button" data-cmd="help">help</button>
+  </div>
+  <form id="term-form" class="term-in" autocomplete="off">
+    <label for="term-input" class="prompt">pedro@sterra:~$</label>
+    <input id="term-input" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go">
+  </form>
+</section>
+
+<!-- ajuda de atalhos -->
+<dialog id="help" class="help">
+  <h2>atalhos</h2>
+  <dl class="kv">
+    <div><dt>1–6</dt><dd>ir para a aba</dd></div>
+    <div><dt>j / k</dt><dd>próxima / anterior</dd></div>
+    <div><dt>/ ou `</dt><dd>abrir terminal</dd></div>
+    <div><dt>esc</dt><dd>fechar</dd></div>
+    <div><dt>?</dt><dd>esta ajuda</dd></div>
+  </dl>
+  <form method="dialog"><button class="btn">ok</button></form>
+</dialog>
+
+<div class="crt" aria-hidden="true"></div>
+
+<script src="js/content.js"></script>
+<script src="js/face-data.js"></script>
+<script src="js/face.js"></script>
+<script src="js/tabs.js"></script>
+<script src="js/terminal.js"></script>
+</body>
+</html>
